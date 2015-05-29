@@ -1,4 +1,4 @@
 Welcome to the matchDog wiki!
 
-Índice
+#Índice
 [Reuniões](Reuniões)
