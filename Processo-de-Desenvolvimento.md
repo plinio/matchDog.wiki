@@ -1,16 +1,23 @@
 ATIVIDADES:
 * Elicitação de Requisitos 
-  * ENTRADAS: Brainstorm / troca de ideias
-  * SAIDAS: Historias de Usuario
+  * Entradas: Brainstorm / troca de ideias 
+  * Saídas: Historias de Usuario / wireframe / mapa mental  
+  * Ferramentas: Google Docs
+
 * Análise de Requisitos
-  * ENTRADAS: Histórias de Usuario
-  * SAÍDAS: Historias de Usuario Detalhadas / Casos de Teste / Prototipos / Diagramas
+  * Entradas: Histórias de Usuario
+  * Saídas: Historias de Usuario Detalhadas / Casos de Teste / Prototipos / Diagramas
+  * Ferramentas: trello / pencil / astah
+
 * Implementação e Testes
-  * ENTRADAS: Histórias de Usuario (ISSUES) / CAFÉ
-  * SAÍDAS: CÓDIGO FONTE / Manual de Implantação
+  * Entradas: Histórias de Usuario (ISSUES) / CAFÉ
+  * Saídas: CÓDIGO FONTE / Manual de Implantação
+  * Ferramentas: Ruby on Rails
+
 * Implantação
-  * ENTRADAS: Código Fonte / Manual de Implantação
-  * SAÍDAS: App em produção / Manual de uso / Release Notes
+  * Entradas: Código Fonte / Manual de Implantação
+  * Saídas: App em produção / Manual de uso / Release Notes
+  * Ferramentas: Google Docs
 
 
 ARTEFATOS:
