@@ -16,3 +16,4 @@ Assunto: ajustes iniciais
 * Cadastra vários cachorros e no canto superior direito escolhe o perfil do cachorro que estará usando, após o login na primeira tela se tiver mais de um cachorro seleciona o perfil que estará usando no momento
 * Quando haver interesse mutuo entre dentre cachorros libera uma opção de chat para os dois donos
 * A condição para dar MATCH é apertar no verde para um determinado cachorro e o interesse ter sido recíproco
+* No chat deve ter um botão "Não rola" onde clicado por um dos participantes mostra o desinteresse desistindo deste MATCH, deverá ser exibida uma janela com as opções de porque não quer o match
