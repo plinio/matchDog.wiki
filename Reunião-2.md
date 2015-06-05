@@ -8,4 +8,4 @@ Assunto: ajustes iniciais
 * Definido o wiki 
 * Montado template do Storie Card
 * Feito um brainstorm do que deverá ter o sistema
-
+* Desenhado o possível fluxo
