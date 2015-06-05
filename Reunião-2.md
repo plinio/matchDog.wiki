@@ -9,3 +9,7 @@ Assunto: ajustes iniciais
 * Montado template do Storie Card
 * Feito um brainstorm do que deverá ter o sistema
 * Desenhado o possível fluxo
+
+
+
+Definido que faremos as Histórias de Usuários para cumprir a etapa de elicitação de requisitos
