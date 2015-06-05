@@ -7,3 +7,9 @@ Assunto: ajustes iniciais
 * Definidos os artefatos pretendidos
 * Definido o wiki 
 * Montado template do Storie Card
+
+
+# Brainstorm
+Login via Facebook
+Cadastra vários cachorros e no canto superior direito escolhe o perfil do cachorro que estará usando
+
