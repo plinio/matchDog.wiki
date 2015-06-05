@@ -7,4 +7,4 @@
 * A condição para dar MATCH é apertar no verde para um determinado cachorro e o interesse ter sido recíproco
 * No chat deve ter um botão "Não rola" onde clicado por um dos participantes mostra o desinteresse desistindo deste MATCH, deverá ser exibida uma janela com as opções de porque não quer o match
 * Não vai ter segunda chance, quem for recusado e/ou selecionou o "Não rola" não é mais apresentado
-* No cadastro geral deve ter uma opção de lista de cidades, podendo incluir 5 cidades
+* No cadastro do usuário deve ter uma opção de lista de cidades, podendo incluir 5 cidades
