@@ -9,3 +9,7 @@
 * Não vai ter segunda chance, quem for recusado e/ou selecionou o "Não rola" não é mais apresentado
 * No cadastro do usuário deve ter uma opção de lista de cidades, podendo incluir 5 cidades
 * Na tela de match aparecem os chats de todos os cachorros de um usuário, com uma identificação de qual cachorro está relacionado aquele match
+
+
+* Gerado o artefato com desenhos e rabiscos levantados no brainstorming
+https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit?usp=sharing
