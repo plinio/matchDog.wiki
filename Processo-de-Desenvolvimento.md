@@ -1,7 +1,7 @@
 ATIVIDADES:
 * [Elicitação de Requisitos ](Elicitação-de-Requisitos)
-  * Entradas: [Brainstorm / troca de ideias 
-  * Saídas: Historias de Usuario / [wireframe](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit?usp=sharing) / mapa mental  
+  * Entradas: Brainstorm / troca de ideias 
+  * Saídas: Historias de Usuario / [wireframe](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit?usp=sharing) / mapa mental  / [Planilha de Rastreabilidade - Mapa de produtos](https://docs.google.com/spreadsheets/d/1uspCWD0_1hwzjzYYK1D04RjJidCR-1ChXxPmYbMBJ9c/edit?usp=sharing)
   * Ferramentas: Google Docs
 
 * Análise de Requisitos
