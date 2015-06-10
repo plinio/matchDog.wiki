@@ -6,7 +6,7 @@ ATIVIDADES:
 
 * Análise de Requisitos
   * Entradas: Histórias de Usuario
-  * Saídas: Historias de Usuario Detalhadas / Casos de Teste / Prototipos / Diagramas
+  * Saídas: Historias de Usuario Detalhadas / Casos de Teste / Prototipos / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
   * Ferramentas: trello / pencil / astah
 
 * Implementação e Testes
