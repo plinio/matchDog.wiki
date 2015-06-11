@@ -1,8 +1,8 @@
 # FRENTE
 ### EU COMO 
-dono(a) de cachorro
+                  dono(a) de cachorro
 ### QUERO PODER
-adicionar os meus cachorros com fotos deles
+                adicionar os meus cachorros com fotos deles
 ### PARA
 	poder tentar achar mais fácil possíveis cruzas
 
