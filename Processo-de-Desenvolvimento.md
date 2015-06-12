@@ -2,15 +2,15 @@ ATIVIDADES:
 * Elicitação de Requisitos - em andamento
   * Entradas: [Brainstorm](Brainstorming) / troca de ideias 
   * Saídas: Historias de Usuario / wireframe  / [mapa mental](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit)  / [Planilha de Rastreabilidade - Mapa de produtos](https://docs.google.com/spreadsheets/d/1uspCWD0_1hwzjzYYK1D04RjJidCR-1ChXxPmYbMBJ9c/edit?usp=sharing) / [Template Story Card](Template-Story-Card)
-  * Ferramentas: Google Docs
+  * Ferramentas: Google Docs / Hangout
 
 * Análise de Requisitos
   * Entradas: Histórias de Usuario
-  * Saídas: [Historias de Usuario Detalhadas](User-Story-Cards) / Casos de Teste / Prototipos / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
+  * Saídas: [Historias de Usuario Detalhadas(Issues)](User-Story-Cards) / Casos de Teste / Prototipos / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
   * Ferramentas: github / pencil / astah
 
 * Implementação e Testes
-  * Entradas: Histórias de Usuario (ISSUES) / CAFÉ
+  * Entradas: Histórias de Usuario (Issues) / CAFÉ ... muito CAFÉ
   * Saídas: CÓDIGO FONTE / Manual de Implantação
   * Ferramentas: Ruby on Rails
 
