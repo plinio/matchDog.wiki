@@ -25,8 +25,8 @@ ARTEFATOS:
 * Análise
  * Histórias do Usuário / Casos de Teste
  * Protótipos
- * Diagrama de Classe
- * Diagrama de Atividade (Histórias mais complexas)
+ * [Diagrama de Classe](https://github.com/plinio/matchDog/tree/master/docs/diagramas)
+ * [Diagrama de Atividade] (https://github.com/plinio/matchDog/tree/master/docs/diagramas)
  * Diagrama de Estados (caso necessário)
   
 * Implementação
