@@ -6,7 +6,7 @@ ATIVIDADES:
 
 * Análise de Requisitos
   * Entradas: Histórias de Usuario
-  * Saídas: [Historias de Usuario Detalhadas(Issues)](User-Story-Cards) / Casos de Teste / Prototipos / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
+  * Saídas: [Historias de Usuario Detalhadas(Issues)](User-Story-Cards) / Casos de Teste / [Prototipos](https://github.com/plinio/matchDog/tree/master/docs/prototipos) / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
   * Ferramentas: github / pencil / astah
 
 * Implementação e Testes
@@ -37,4 +37,3 @@ ARTEFATOS:
  * Release Notes !?
  * Manual de Implantação 
  * Manual de Uso
-
