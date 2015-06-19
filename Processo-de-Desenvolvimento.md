@@ -1,7 +1,7 @@
 ATIVIDADES:
 * Elicitação de Requisitos - em andamento
   * Entradas: [Brainstorm](Brainstorming) / troca de ideias 
-  * Saídas: Historias de Usuario / wireframe  / [mapa mental](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit)  / [Planilha de Rastreabilidade - Mapa de produtos](https://docs.google.com/spreadsheets/d/1uspCWD0_1hwzjzYYK1D04RjJidCR-1ChXxPmYbMBJ9c/edit?usp=sharing) / [Template Story Card](Template-Story-Card)
+  * Saídas: Historias de Usuario / wireframe  / [mapa mental](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit)  / [Planilha de Rastreabilidade - Mapa de produtos](https://docs.google.com/spreadsheets/d/1uspCWD0_1hwzjzYYK1D04RjJidCR-1ChXxPmYbMBJ9c/edit?usp=sharing) / [Template Story Card](Template-Story-Card) / [Atributos de qualidadee](https://docs.google.com/a/cin.ufpe.br/document/d/1VUQTDGQkqDinC23n6F4msGoFAUTm1czxsJgTH1_qThw/edit?usp=sharing)
   * Ferramentas: Google Docs / Hangout
 
 * Análise de Requisitos
