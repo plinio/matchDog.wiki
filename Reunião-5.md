@@ -6,10 +6,9 @@ Assunto: Tarefas concluidas e proximas tarefas
 * Apresentação da funcionalidade de Omniauth
 * Apresentação dos models desenvolvidos
 
+Próximas tarefas:
+* Telas de Cadastro de Dono e Dog
+* Login Próprio (sem o face)
+* Fazer testes automatizados dos models
 
-* Próximas tarefas:
-*+ Telas de Cadastro de Dono e Dog
-*+ Login Próprio (sem o face)
-*+ Fazer testes automatizados dos models
-
-* Próxima Reunião: 
+Próxima Reunião: 
