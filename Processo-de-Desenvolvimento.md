@@ -12,7 +12,7 @@ ATIVIDADES:
 * Implementação e Testes
   * Entradas:  [Historias de Usuario Detalhadas(Issues)](https://github.com/plinio/matchDog/issues) / CAFÉ ... muito CAFÉ
   * Saídas: [CÓDIGO FONTE](https://github.com/plinio/matchDog/tree/master) / Manual de Implantação
-  * Ferramentas: Cloud9 / Ruby on Rails / [Teste no Heroku](http://matchdog.herokuapp.com/)
+  * Ferramentas: Cloud9 / Ruby on Rails / [Teste no Heroku](http://matchdog.herokuapp.com/) / [Montagem ambiente de teste no Heroku](Guia-de-Implantação-no-Heroku)
 
 * Implantação
   * Entradas: Código Fonte / Manual de Implantação
