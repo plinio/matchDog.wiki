@@ -1,18 +1,18 @@
 ATIVIDADES:
 * Elicitação de Requisitos - em andamento
   * Entradas: [Brainstorm](Brainstorming) / troca de ideias 
-  * Saídas: Historias de Usuario / wireframe  / [mapa mental](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit)  / [Planilha de Rastreabilidade - Mapa de produtos](https://docs.google.com/spreadsheets/d/1uspCWD0_1hwzjzYYK1D04RjJidCR-1ChXxPmYbMBJ9c/edit?usp=sharing) / [Template Story Card](Template-Story-Card) / [Atributos de qualidadee](https://docs.google.com/a/cin.ufpe.br/document/d/1VUQTDGQkqDinC23n6F4msGoFAUTm1czxsJgTH1_qThw/edit?usp=sharing)
+  * Saídas: [Historias de Usuario](User-Story-Cards) / wireframe  / [mapa mental](https://docs.google.com/drawings/d/1urIqRrJYLNugdWPbKFx804Z5O7HLRwhXRy2pBd1tqyU/edit)  / [Planilha de Rastreabilidade - Mapa de produtos](https://docs.google.com/spreadsheets/d/1uspCWD0_1hwzjzYYK1D04RjJidCR-1ChXxPmYbMBJ9c/edit?usp=sharing) / [Template Story Card](Template-Story-Card) / [Atributos de qualidadee](https://docs.google.com/a/cin.ufpe.br/document/d/1VUQTDGQkqDinC23n6F4msGoFAUTm1czxsJgTH1_qThw/edit?usp=sharing)
   * Ferramentas: Google Docs / Hangout
 
 * Análise de Requisitos
-  * Entradas: Histórias de Usuario
-  * Saídas: [Historias de Usuario Detalhadas(Issues)](User-Story-Cards) / Casos de Teste / [Prototipos](https://github.com/plinio/matchDog/tree/master/docs/prototipos) / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
+  * Entradas: [Historias de Usuario](User-Story-Cards)
+  * Saídas: [Historias de Usuario Detalhadas(Issues)](https://github.com/plinio/matchDog/issues) / Casos de Teste / [Prototipos](https://github.com/plinio/matchDog/tree/master/docs/prototipos) / Diagramas / [Lista de Requisitos](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
   * Ferramentas: github / pencil / astah
 
 * Implementação e Testes
-  * Entradas: Histórias de Usuario (Issues) / CAFÉ ... muito CAFÉ
-  * Saídas: CÓDIGO FONTE / Manual de Implantação
-  * Ferramentas: Ruby on Rails
+  * Entradas:  [Historias de Usuario Detalhadas(Issues)](https://github.com/plinio/matchDog/issues) / CAFÉ ... muito CAFÉ
+  * Saídas: [CÓDIGO FONTE](https://github.com/plinio/matchDog/tree/master) / Manual de Implantação
+  * Ferramentas: Cloud9 / Ruby on Rails 
 
 * Implantação
   * Entradas: Código Fonte / Manual de Implantação
