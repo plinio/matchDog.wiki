@@ -10,7 +10,17 @@ Utiliza a biblioteca [Omniauth-facebook](https://rubygems.org/gems/omniauth-face
         provider :facebook, ID_DO_APP_DO_FACEBOOK, "APP_SECRET_DO_APP_DO_FACEBOOK"
     end
 
-3. Todos os demais passos já estão configurados seguindo o tutorial, porém como sugerido nele, o usuário seria a entidade Users, no nosso caso os atributos estão todos em dono.
+3. Alterar a id nos arquivos "app/views/layouts/initial[application].html.erb" para funcionar o curtir e compartilhar
+
+    window.fbAsyncInit = function() {
+       FB.init({
+         appId      : 'ID_DO_APP_DO_FACEBOOK',
+         xfbml      : true,
+         version    : 'v2.3'
+       });
+    };
+
+4. Todos os demais passos já estão configurados seguindo o tutorial, porém como sugerido nele, o usuário seria a entidade Users, no nosso caso os atributos estão todos em dono.
 
 Referência:
 
