@@ -15,3 +15,7 @@ _ Os comandos devem ser executados no terminal da IDE do C9 ou da máquina local
    rake db:seed
 
 Feito isso a máquina deve estar pronta para funcionar.
+
+
+Manual para commitar como colaborador na máquina
+https://devcenter.heroku.com/articles/collab
