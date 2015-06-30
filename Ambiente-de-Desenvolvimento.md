@@ -8,4 +8,8 @@
 
 * Ainda no terminal digitar bundle install para baixar as dependências do projeto
 
+* Digite rake db:drop db:migrate db:seed para implantar o banco
+
+* Para configurar a integração com Facebook use [este manual](Integração-Facebook)
+
 * Para rodar o servidor embutido digite no terminal rails s -p $PORT -b $IP
