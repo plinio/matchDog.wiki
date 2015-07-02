@@ -3,6 +3,11 @@ _ Os comandos devem ser executados no terminal da IDE do C9 ou da máquina local
 1. Criando a máquina:
 
     heroku create nomeDaMaquina
+    
+Ao invez desse create, nO meu funcionou colocando as seguintes linhas no .git/config
+    [remote "heroku"]
+       url = https://git.heroku.com/matchdog.git
+       fetch = +refs/heads/*:refs/remotes/heroku/*
 
 2. Subindo os códigos:
 
