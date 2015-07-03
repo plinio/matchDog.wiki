@@ -22,6 +22,13 @@ Utiliza a biblioteca [Omniauth-facebook](https://rubygems.org/gems/omniauth-face
 
 4. Todos os demais passos já estão configurados seguindo o tutorial, porém como sugerido nele, o usuário seria a entidade Users, no nosso caso os atributos estão todos em dono.
 
+
+Execute na sua maquina:
+export FACEBOOK_KEY="1457763167857137"
+export config:set FACEBOOK_SECRET="d7381dce92f83b67e2d617b3522c08e5"
+
+Se necessário vá em developers.facebook.com, Acesse o App e no Menu Configurações altere o valor de 'Site url'
+
 Referência:
 
 * http://agelber.com/blog/adding-facebook-auth-to-rails/
