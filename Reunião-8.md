@@ -10,3 +10,5 @@ Assunto: Encaminhamentos para fechamento do projeto
 
 4. Identificados pontos de ajustes para melhorar os atributos de qualidade
 
+5. Decido por encaminhar para implantação do projeto
+
