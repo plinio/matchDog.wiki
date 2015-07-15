@@ -25,7 +25,37 @@ Optamos por rodar a aplicação com Ubuntu Server 14.04. Sendo assim este manual
 
 `rvm use 2.2.1 --default`
 
-****
+**Instalando o RubyGems**
+
+`rvm rubygems current`
+
+**Instalando o Rails**
+
+`gem install rails`
+
+**Instalando o Passenger**
+
+`gem install passenger`
+
+**Agora vamos ao NGYNX**
+
+`rvmsudo passenger-install-nginx-module`
+
+`apt-get install nginx`
+
+`vim /etc/nginx/sites-available/default`
+
+Altere a linha root deixando como abaixo
+
+`root /var/www/matchDog/public`
+
+**Clonando o MatchDog**
+
+rodar o comando na pasta /var/www
+
+`sudo git clone https://github.com/plinio/matchDog.git`
+
+
 
 
 ### Referência:
