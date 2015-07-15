@@ -1,6 +1,6 @@
 Optamos por rodar a aplicação com Ubuntu Server 14.04. Sendo assim este manual é para esta plataforma.
 
-**Instalando pacotes**
+**Instalando pacotes e configurando o Ruby**
 
 `sudo apt-get update`
 
@@ -17,6 +17,31 @@ Optamos por rodar a aplicação com Ubuntu Server 14.04. Sendo assim este manual
 `rvm use 2.2.1 --default`
 
 `ruby -v`
+
+
+
+**Instalando node**
+
+`sudo add-apt-repository ppa:chris-lea/node.js`
+
+`sudo apt-get update`
+
+`sudo apt-get install nodejs`
+
+
+**Instalando rails**
+gem install rails -v 4.2.1
+
+**Instalando Postgres**
+`sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"`
+
+`wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -`
+
+`sudo apt-get update`
+
+`sudo apt-get install postgresql-common`
+
+`sudo apt-get install postgresql-9.3 libpq-dev`
 
 ### Referência:
 https://gorails.com/setup/ubuntu/14.10
