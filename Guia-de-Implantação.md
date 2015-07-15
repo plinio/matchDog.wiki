@@ -30,6 +30,7 @@ Optamos por rodar a aplicação com Ubuntu Server 14.04. Sendo assim este manual
 
 
 **Instalando rails**
+
 gem install rails -v 4.2.1
 
 **Instalando Postgres**
@@ -42,6 +43,14 @@ gem install rails -v 4.2.1
 `sudo apt-get install postgresql-common`
 
 `sudo apt-get install postgresql-9.3 libpq-dev`
+
+`sudo -u postgres createuser matchdog -s`
+
+`sudo -u postgres psql`
+
+`postgres=# \password chris`
+
+
 
 ### Referência:
 https://gorails.com/setup/ubuntu/14.10
