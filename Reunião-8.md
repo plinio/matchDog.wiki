@@ -4,4 +4,6 @@ Assunto: Encaminhamentos para fechamento do projeto
 
 1. Decisões sobre implantar o botão voltar, votado por tirar a funcionalidade. Detalhes no fechamento da issue #34.
 
-2. 
+2. Votado sobre comportamento caso role um match entre os usuários ao clicar em UAU
+
+3.
