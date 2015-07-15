@@ -6,4 +6,4 @@ Assunto: Encaminhamentos para fechamento do projeto
 
 2. Votado sobre comportamento caso role um match entre os usuários ao clicar em UAU
 
-3.
+3. Combinado que assim que fechar as issues do servidor 
