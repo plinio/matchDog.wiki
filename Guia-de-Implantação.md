@@ -1,8 +1,8 @@
 Optamos por rodar a aplicação com Ubuntu Server 14.04. Sendo assim este manual é para esta plataforma.
 
-*Instalando o curl*
+**Instalando o curl**
 
-     sudo apt-get install curl
+`sudo apt-get install curl`
 
 
 
