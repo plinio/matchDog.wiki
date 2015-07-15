@@ -14,7 +14,19 @@ Optamos por rodar a aplicação com Ubuntu Server 14.04. Sendo assim este manual
 `source ~/.rvm/scripts/rvm`
 
 **Instalar dependências do RVM**
+
 `rvm requirements`
+
+**Instalando a versão correta do Ruby**
+
+`rvm install 2.2.1`
+
+**Configurando a versão padrão**
+
+`rvm use 2.2.1 --default`
+
+****
+
 
 ### Referência:
 https://www.digitalocean.com/community/tutorials/how-to-install-rails-and-nginx-with-passenger-on-ubuntu
