@@ -51,6 +51,21 @@ gem install rails -v 4.2.1
 `postgres=# \password chris`
 
 
+**Baixando MatchDog**
+
+`mkdir /var/www`
+
+`cd /var/www`
+
+`sudo git clone https://github.com/plinio/matchDog.git`
+
+`bundle install`
+
+**Rodando o banco**
+
+`rake db:migrate db:seed`
+
+
 
 ### Referência:
 https://gorails.com/setup/ubuntu/14.10
