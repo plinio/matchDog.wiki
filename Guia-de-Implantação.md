@@ -66,6 +66,18 @@ gem install rails -v 4.2.1
 `rake db:migrate db:seed`
 
 
+**Testando Rails**
+
+`rails s -p AQUI_VAI_O_IP`
+
+
+Acesse a URL http://SEU-IP:3000 para testar
+
+
+
+
+
+
 
 ### Referência:
 https://gorails.com/setup/ubuntu/14.10
