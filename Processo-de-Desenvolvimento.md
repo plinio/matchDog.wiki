@@ -16,7 +16,7 @@ ATIVIDADES:
 
 * Implantação
   * Entradas: Código Fonte / Manual de Implantação
-  * Saídas: App em produção / Manual de uso / Release Notes
+  * Saídas: App em produção / [Manual de uso](https://github.com/plinio/matchDog/blob/master/docs/manualUsuarioMatchDog.pdf) / Release Notes
   * Ferramentas: Google Docs
 
 
