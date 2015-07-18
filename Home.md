@@ -9,7 +9,7 @@
 * [Brainstorm](Brainstorming)
 
 ## Análise
-* [Template para User Story Cards](Template-Story-Cards)
+* [Template para User Story Cards](Template-Story-Card)
 * [User Story Cards](User-Story-Cards)
 
 ## Implementação
