@@ -48,7 +48,7 @@ gem install rails -v 4.2.1
 
 `sudo -u postgres psql`
 
-`postgres=# \password chris`
+`postgres=# \password matchdog`
 
 
 **Baixando MatchDog**
@@ -74,10 +74,67 @@ gem install rails -v 4.2.1
 Acesse a URL http://SEU-IP:3000 para testar
 
 
+## Colocando a máquina rodar com nginx 
 
+** Instalando o Nginx com Passenger
 
+`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7`
 
+`sudo vim /etc/apt/sources.list.d/passenger.list`
+
+Coloque o conteúdo dentro
+
+`deb https://oss-binaries.phusionpassenger.com/apt/passenger trusty main`
+
+Salve e continue
+
+`sudo chown root: /etc/apt/sources.list.d/passenger.list`
+`sudo chmod 600 /etc/apt/sources.list.d/passenger.list`
+
+`sudo apt-get update`
+
+`sudo apt-get install nginx-extras passenger`
+
+`sudo nano /etc/nginx/nginx.conf`
+
+Descomente as linhas
+
+`passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;`
+`passenger_ruby /usr/bin/passenger_free_ruby;`
+
+Salve e continue
+
+`vim /var/www/matchDog/Gemfile`
+
+descomente a linha
+
+`gem 'therubyracer',  platforms: :ruby`
+
+salve e continue
+
+`bundle install`
+
+`sudo vim /etc/nginx/sites-available/default`
+
+Deixe o conteúdo de server conforme abaixo:
+
+server {
+        listen 80 default_server;
+        #listen [::]:80 default_server;
+        server_name URL_DA_MAQUINA_NA_AMAZON;
+        passenger_enabled on;
+        passenger_app_env development;
+        root /var/www/matchDog/public;
+}
+
+Salve e restart
+
+`sudo /etc/init.d/nginx restart`
 
 
 ### Referência:
 https://gorails.com/setup/ubuntu/14.10
+
+https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-passenger-and-nginx-on-ubuntu-14-04
+
+https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#_deploying_to_a_virtual_host_8217_s_root
