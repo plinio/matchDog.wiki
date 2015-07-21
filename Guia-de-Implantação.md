@@ -118,14 +118,14 @@ salve e continue
 
 Deixe o conteúdo de server conforme abaixo:
 
-server {
+    server {
         listen 80 default_server;
         #listen [::]:80 default_server;
         server_name URL_DA_MAQUINA_NA_AMAZON;
         passenger_enabled on;
         passenger_app_env development;
         root /var/www/matchDog/public;
-}
+    }
 
 Salve e restart
 
