@@ -1,0 +1,1 @@
+A lista de requisitos pode ser acessada [aqui](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
