@@ -24,8 +24,8 @@ Utiliza a biblioteca [Omniauth-facebook](https://rubygems.org/gems/omniauth-face
 
 
 Execute na sua maquina:
-export FACEBOOK_KEY="1457763167857137"
-export config:set FACEBOOK_SECRET="d7381dce92f83b67e2d617b3522c08e5"
+export FACEBOOK_KEY="ID_APP"
+export config:set FACEBOOK_SECRET="FACEBOOK SECRET"
 
 Se necessário vá em developers.facebook.com, Acesse o App e no Menu Configurações altere o valor de 'Site url'
 
