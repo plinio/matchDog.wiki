@@ -7,10 +7,11 @@
 
 ## Elicitação
 * [Brainstorm](Brainstorming)
-
-## Análise
 * [Template para User Story Cards](Template-Story-Card)
 * [User Story Cards](User-Story-Cards)
+
+## Análise
+
 
 ## Implementação
 * [Manual de Integração com Facebook](Integração-Facebook)
