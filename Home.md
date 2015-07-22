@@ -12,6 +12,7 @@
 
 ## Análise
 * [Requisitos Funcionais](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
+* [Protótipos de tela](https://github.com/plinio/matchDog/tree/master/docs/prototipos/telas_img)
 
 ## Implementação
 * [Manual de Integração com Facebook](Integração-Facebook)
