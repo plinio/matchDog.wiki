@@ -11,7 +11,7 @@
 * [User Story Cards](User-Story-Cards)
 
 ## Análise
-
+* [Requisitos Funcionais](https://docs.google.com/spreadsheets/d/1AR5Wt9tHVvVh-l0YQpKI4TpVGz0Er2iPN7XBNEmQYXI/edit?usp=sharing)
 
 ## Implementação
 * [Manual de Integração com Facebook](Integração-Facebook)
