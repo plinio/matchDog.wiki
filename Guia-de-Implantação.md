@@ -132,6 +132,12 @@ Salve e restart
 `sudo /etc/init.d/nginx restart`
 
 
+Está rodando em 
+
+http://ec2-54-69-107-109.us-west-2.compute.amazonaws.com 
+
+(mas sem a integração do login do Facebook)
+
 ### Referência:
 https://gorails.com/setup/ubuntu/14.10
 
