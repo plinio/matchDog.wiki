@@ -12,9 +12,9 @@ ATIVIDADES:
 * Implementação e Testes
   * Entrada principal:  Issues / CAFÉ ... muito CAFÉ
   * Saídas: CÓDIGO FONTE
-  * Ferramentas: Cloud9 / Ruby on Rails / Heroku 
+  * Ferramentas: Cloud9 / Ruby on Rails / Heroku / Git / GitHub 
 
 * Implantação
   * Entrada principal: Código Fonte
   * Saídas: App em produção / Manual de Implantação / Manual do usuário / Vídeo demonstrativo /  Release Notes
-  * Ferramentas: Google Docs
+  * Ferramentas: Google Docs / Youtube / GitHub 
