@@ -1,6 +1,6 @@
 ATIVIDADES:
 * Elicitação de Requisitos - em andamento
-  * Entradas: Brainstorming
+  * Entrada principal: Brainstorming
   * Saídas:  wireframe / mapa mental / Template Story Card / Historias de Usuário / Planilha de Rastreabilidade de Concorrentes
   * Ferramentas: Google Docs / Hangout
 
