@@ -5,6 +5,7 @@
 * [Processo de Desenvolvimento](Processo-de-Desenvolvimento)
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
 * [Manual de Integração com Facebook](Integração-Facebook)
+* [Relatório Final do Projeto](https://github.com/plinio/matchDog/blob/master/docs/RelatorioFinalMatchDog.docx.pdf)
 
 ## Elicitação de Requisitos
 * [Brainstorm](Brainstorming)
